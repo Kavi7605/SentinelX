@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SentinelX.EngineTest/SentinelX.EngineTest.vcxproj" Id="77f9c828-91a0-4209-a115-97be75b3847c" />
+  <Project Path="SentinelX.UI/SentinelX.UI.csproj" Id="4c6347d8-82eb-4da5-9ea6-8ab1fab77945" />
+</Solution>
